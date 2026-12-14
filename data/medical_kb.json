@@ -1,0 +1,606 @@
+[
+  {
+    "id": "KB-001",
+    "title": "Tension headache",
+    "title_ar": "صداع التوتر",
+    "specialty_id": "SP-NEUR",
+    "triage": "self_care",
+    "keywords": [
+      "headache",
+      "head pain",
+      "pressure around head",
+      "stress headache",
+      "صداع",
+      "ألم في الرأس",
+      "وجع راس"
+    ],
+    "content": "Band-like pressure on both sides of the head, often linked to stress, poor sleep, screen time or dehydration. Rest, hydration, regular meals and over-the-counter pain relief (paracetamol) usually help. See a neurologist if headaches are frequent (more than twice a week), change pattern, or wake you from sleep."
+  },
+  {
+    "id": "KB-002",
+    "title": "Migraine",
+    "title_ar": "الصداع النصفي",
+    "specialty_id": "SP-NEUR",
+    "triage": "routine",
+    "keywords": [
+      "migraine",
+      "one-sided headache",
+      "throbbing headache",
+      "light sensitivity",
+      "nausea with headache",
+      "صداع نصفي",
+      "شقيقة",
+      "حساسية من الضوء"
+    ],
+    "content": "Throbbing, often one-sided headache lasting 4-72 hours, with nausea or sensitivity to light and sound. Rest in a dark quiet room, hydrate, and take pain relief early. Keep a trigger diary (sleep, caffeine, certain foods). Recurrent migraines should be assessed by a neurologist for preventive treatment."
+  },
+  {
+    "id": "KB-003",
+    "title": "Headache with fever",
+    "title_ar": "صداع مع حمى",
+    "specialty_id": "SP-NEUR",
+    "triage": "urgent",
+    "keywords": [
+      "headache and fever",
+      "fever with headache",
+      "stiff neck",
+      "severe headache fever",
+      "صداع وحرارة",
+      "حمى وصداع",
+      "تيبس الرقبة",
+      "سخونية وصداع"
+    ],
+    "content": "Severe headache with fever lasting more than 24 hours may indicate an infection that needs medical examination. Rest, drink plenty of fluids, avoid bright light and use paracetamol for fever. Seek emergency care immediately if there is neck stiffness, confusion, a rash that does not fade when pressed, or repeated vomiting. Otherwise see a doctor (neurology or internal medicine) within a day."
+  },
+  {
+    "id": "KB-004",
+    "title": "Sudden weakness or facial drooping (stroke signs)",
+    "title_ar": "علامات الجلطة الدماغية",
+    "specialty_id": "SP-NEUR",
+    "triage": "emergency",
+    "keywords": [
+      "face drooping",
+      "arm weakness",
+      "slurred speech",
+      "sudden numbness",
+      "stroke",
+      "sudden vision loss",
+      "ميلان الوجه",
+      "ضعف مفاجئ",
+      "ثقل في اللسان",
+      "جلطة",
+      "تنميل مفاجئ"
+    ],
+    "content": "Sudden face drooping, arm or leg weakness, slurred speech, or sudden loss of vision are warning signs of stroke. This is an emergency: call an ambulance immediately and note the time symptoms started. Do not wait to see if symptoms pass."
+  },
+  {
+    "id": "KB-005",
+    "title": "Dizziness and vertigo",
+    "title_ar": "الدوخة والدوار",
+    "specialty_id": "SP-ENT",
+    "triage": "routine",
+    "keywords": [
+      "dizziness",
+      "vertigo",
+      "room spinning",
+      "lightheaded",
+      "balance problems",
+      "دوخة",
+      "دوار",
+      "الدنيا بتلف",
+      "عدم اتزان"
+    ],
+    "content": "Spinning sensation or lightheadedness can come from inner-ear problems, dehydration, low blood pressure or low blood sugar. Sit or lie down, hydrate and get up slowly. Recurrent vertigo should be checked by an ENT specialist. Dizziness with chest pain, fainting or one-sided weakness needs emergency care."
+  },
+  {
+    "id": "KB-006",
+    "title": "Chest pain with shortness of breath",
+    "title_ar": "ألم الصدر مع ضيق التنفس",
+    "specialty_id": "SP-CARD",
+    "triage": "emergency",
+    "keywords": [
+      "chest pain",
+      "chest tightness",
+      "shortness of breath",
+      "pain spreading to arm",
+      "pain in jaw",
+      "heart attack",
+      "ألم في الصدر",
+      "ضيق في التنفس",
+      "ضيق تنفس",
+      "وجع في الصدر",
+      "نغزة في القلب"
+    ],
+    "content": "Chest pain or pressure, especially with shortness of breath, sweating, nausea, or pain spreading to the arm, jaw or back, can be a heart attack. Call an ambulance immediately; do not drive yourself. If not allergic, chewing an aspirin may help while waiting. After emergency evaluation, follow up with a cardiologist."
+  },
+  {
+    "id": "KB-007",
+    "title": "Palpitations",
+    "title_ar": "خفقان القلب",
+    "specialty_id": "SP-CARD",
+    "triage": "routine",
+    "keywords": [
+      "palpitations",
+      "heart racing",
+      "irregular heartbeat",
+      "skipped beats",
+      "fluttering",
+      "خفقان",
+      "سرعة ضربات القلب",
+      "دقات قلب سريعة",
+      "عدم انتظام ضربات القلب"
+    ],
+    "content": "A racing or fluttering heartbeat is often triggered by caffeine, stress, dehydration or lack of sleep. Reduce caffeine and energy drinks, hydrate and rest. Recurrent palpitations should be evaluated by a cardiologist (ECG, Holter monitor). Seek urgent care if palpitations come with fainting, chest pain or breathlessness."
+  },
+  {
+    "id": "KB-008",
+    "title": "High blood pressure",
+    "title_ar": "ارتفاع ضغط الدم",
+    "specialty_id": "SP-CARD",
+    "triage": "routine",
+    "keywords": [
+      "high blood pressure",
+      "hypertension",
+      "bp high",
+      "pressure reading high",
+      "ضغط عالي",
+      "ارتفاع الضغط",
+      "ضغط الدم"
+    ],
+    "content": "Hypertension often has no symptoms but increases the risk of heart disease and stroke. Reduce salt, stay active, keep a healthy weight and monitor readings at home. Readings consistently above 140/90 should be reviewed by a cardiologist or internist. A reading above 180/120 with headache, chest pain or vision changes is an emergency."
+  },
+  {
+    "id": "KB-009",
+    "title": "Common cold",
+    "title_ar": "نزلات البرد",
+    "specialty_id": "SP-INTM",
+    "triage": "self_care",
+    "keywords": [
+      "cold",
+      "runny nose",
+      "sneezing",
+      "blocked nose",
+      "mild sore throat",
+      "زكام",
+      "برد",
+      "رشح",
+      "سيلان الأنف",
+      "عطس"
+    ],
+    "content": "Viral colds usually resolve within 7-10 days. Rest, warm fluids, saline nasal spray and paracetamol for discomfort help. Antibiotics do not treat colds. See a doctor if symptoms last more than 10 days, fever exceeds 39°C, or breathing becomes difficult."
+  },
+  {
+    "id": "KB-010",
+    "title": "Flu (influenza)",
+    "title_ar": "الإنفلونزا",
+    "specialty_id": "SP-INTM",
+    "triage": "routine",
+    "keywords": [
+      "flu",
+      "influenza",
+      "fever and body aches",
+      "chills",
+      "fatigue with fever",
+      "إنفلونزا",
+      "انفلونزا",
+      "دور برد",
+      "حرارة وتكسير",
+      "رعشة"
+    ],
+    "content": "Flu causes sudden fever, body aches, chills, fatigue and cough. Rest, fluids and fever control are key. Antiviral medication works best when started within 48 hours, so people with chronic illness, pregnancy or age over 65 should see an internist early. Seek urgent care for breathing difficulty or persistent high fever."
+  },
+  {
+    "id": "KB-011",
+    "title": "Persistent fever",
+    "title_ar": "حمى مستمرة",
+    "specialty_id": "SP-INTM",
+    "triage": "urgent",
+    "keywords": [
+      "fever",
+      "high temperature",
+      "fever for days",
+      "persistent fever",
+      "حرارة",
+      "حمى",
+      "سخونية",
+      "ارتفاع درجة الحرارة"
+    ],
+    "content": "Fever is the body's response to infection. Use paracetamol, drink fluids and rest. A fever lasting more than 3 days, above 39.5°C, or with rash, confusion, breathing trouble or severe pain needs prompt medical evaluation by an internal medicine doctor."
+  },
+  {
+    "id": "KB-012",
+    "title": "Sore throat and tonsillitis",
+    "title_ar": "التهاب الحلق واللوزتين",
+    "specialty_id": "SP-ENT",
+    "triage": "routine",
+    "keywords": [
+      "sore throat",
+      "tonsillitis",
+      "painful swallowing",
+      "swollen tonsils",
+      "التهاب الحلق",
+      "التهاب اللوز",
+      "ألم عند البلع",
+      "احتقان الزور",
+      "لوز"
+    ],
+    "content": "Most sore throats are viral and improve in a week with warm drinks, salt-water gargles and pain relief. Tonsillitis with high fever, white patches and no cough may be bacterial and need antibiotics prescribed by a doctor. Difficulty breathing, drooling or inability to swallow needs urgent care."
+  },
+  {
+    "id": "KB-013",
+    "title": "Ear pain",
+    "title_ar": "ألم الأذن",
+    "specialty_id": "SP-ENT",
+    "triage": "routine",
+    "keywords": [
+      "ear pain",
+      "earache",
+      "ear infection",
+      "blocked ear",
+      "ear discharge",
+      "ألم في الأذن",
+      "وجع ودن",
+      "التهاب الأذن",
+      "انسداد الأذن"
+    ],
+    "content": "Ear pain is often due to middle-ear or ear-canal infection, especially after a cold or swimming. Pain relief and keeping the ear dry help. Do not insert cotton buds. See an ENT specialist if pain lasts more than 2-3 days, there is discharge, hearing loss or high fever."
+  },
+  {
+    "id": "KB-014",
+    "title": "Sinusitis",
+    "title_ar": "التهاب الجيوب الأنفية",
+    "specialty_id": "SP-ENT",
+    "triage": "routine",
+    "keywords": [
+      "sinus",
+      "sinusitis",
+      "facial pressure",
+      "pain behind eyes",
+      "thick nasal discharge",
+      "جيوب أنفية",
+      "التهاب الجيوب",
+      "ضغط في الوجه"
+    ],
+    "content": "Sinusitis causes facial pressure, blocked nose and thick discharge, often after a cold. Saline rinses, steam inhalation and decongestants (short-term) help. Symptoms beyond 10 days or worsening after initial improvement should be checked by an ENT specialist."
+  },
+  {
+    "id": "KB-015",
+    "title": "Cough",
+    "title_ar": "السعال",
+    "specialty_id": "SP-PULM",
+    "triage": "routine",
+    "keywords": [
+      "cough",
+      "dry cough",
+      "persistent cough",
+      "coughing phlegm",
+      "كحة",
+      "سعال",
+      "كحة ناشفة",
+      "بلغم"
+    ],
+    "content": "Most coughs follow a viral infection and settle within 3 weeks. Warm fluids, honey (not for infants under 1) and avoiding smoke help. A cough lasting more than 3 weeks, coughing blood, weight loss or night sweats should be evaluated by a pulmonologist."
+  },
+  {
+    "id": "KB-016",
+    "title": "Asthma and wheezing",
+    "title_ar": "الربو والصفير",
+    "specialty_id": "SP-PULM",
+    "triage": "urgent",
+    "keywords": [
+      "asthma",
+      "wheezing",
+      "tight chest breathing",
+      "asthma attack",
+      "inhaler",
+      "ربو",
+      "أزمة ربو",
+      "صفير في الصدر",
+      "حساسية صدر"
+    ],
+    "content": "Wheezing and chest tightness can signal asthma. Use your reliever inhaler as prescribed and avoid triggers like smoke and dust. If the inhaler does not help, lips turn bluish, or speaking is difficult, seek emergency care. Regular follow-up with a pulmonologist keeps asthma controlled."
+  },
+  {
+    "id": "KB-017",
+    "title": "Stomach pain and indigestion",
+    "title_ar": "ألم المعدة وعسر الهضم",
+    "specialty_id": "SP-GAST",
+    "triage": "routine",
+    "keywords": [
+      "stomach pain",
+      "indigestion",
+      "heartburn",
+      "acid reflux",
+      "bloating",
+      "ألم في المعدة",
+      "مغص",
+      "حموضة",
+      "حرقان",
+      "انتفاخ",
+      "عسر هضم"
+    ],
+    "content": "Indigestion and heartburn often relate to large or fatty meals, caffeine, smoking or stress. Eat smaller meals, avoid lying down after eating and try antacids. Persistent symptoms beyond 2 weeks, difficulty swallowing, weight loss or black stools need a gastroenterology consultation."
+  },
+  {
+    "id": "KB-018",
+    "title": "Diarrhea and vomiting (gastroenteritis)",
+    "title_ar": "الإسهال والقيء",
+    "specialty_id": "SP-GAST",
+    "triage": "routine",
+    "keywords": [
+      "diarrhea",
+      "vomiting",
+      "food poisoning",
+      "gastroenteritis",
+      "nausea",
+      "إسهال",
+      "اسهال",
+      "قيء",
+      "ترجيع",
+      "تسمم غذائي",
+      "غثيان"
+    ],
+    "content": "Gastroenteritis usually settles in 2-3 days. The main risk is dehydration, so sip oral rehydration solution frequently and eat light foods. Seek care if there is blood in stool, high fever, signs of dehydration (very little urine, dizziness), or symptoms beyond 3 days. Children and elderly people dehydrate faster."
+  },
+  {
+    "id": "KB-019",
+    "title": "Severe abdominal pain",
+    "title_ar": "ألم شديد في البطن",
+    "specialty_id": "SP-GAST",
+    "triage": "emergency",
+    "keywords": [
+      "severe abdominal pain",
+      "right lower abdominal pain",
+      "appendicitis",
+      "rigid abdomen",
+      "ألم شديد في البطن",
+      "الزائدة",
+      "وجع جامد في البطن",
+      "ألم أسفل البطن يمين"
+    ],
+    "content": "Severe or worsening abdominal pain, especially in the lower right side, with fever or vomiting, may be appendicitis or another surgical emergency. Do not eat or take painkillers that may mask symptoms; go to the emergency department promptly."
+  },
+  {
+    "id": "KB-020",
+    "title": "Lower back pain",
+    "title_ar": "ألم أسفل الظهر",
+    "specialty_id": "SP-ORTH",
+    "triage": "self_care",
+    "keywords": [
+      "back pain",
+      "lower back pain",
+      "lumbar pain",
+      "back strain",
+      "ألم في الظهر",
+      "وجع ضهر",
+      "ألم أسفل الظهر",
+      "شد عضلي"
+    ],
+    "content": "Most lower back pain is muscular and improves within a few weeks. Stay gently active, apply heat, use pain relief and keep good posture. See an orthopedic specialist if pain lasts more than 4 weeks or spreads down the leg. Back pain with leg weakness or loss of bladder control is an emergency."
+  },
+  {
+    "id": "KB-021",
+    "title": "Joint pain and knee pain",
+    "title_ar": "ألم المفاصل والركبة",
+    "specialty_id": "SP-ORTH",
+    "triage": "routine",
+    "keywords": [
+      "joint pain",
+      "knee pain",
+      "swollen joint",
+      "arthritis",
+      "stiff joints",
+      "ألم المفاصل",
+      "ألم الركبة",
+      "خشونة",
+      "تورم المفصل",
+      "روماتيزم"
+    ],
+    "content": "Joint pain may come from strain, wear-and-tear arthritis or inflammation. Rest the joint, apply ice for swelling, and use pain relief. Persistent pain, swelling, redness or stiffness in the morning should be assessed by an orthopedic specialist."
+  },
+  {
+    "id": "KB-022",
+    "title": "Sprains and minor injuries",
+    "title_ar": "الالتواء والإصابات البسيطة",
+    "specialty_id": "SP-ORTH",
+    "triage": "self_care",
+    "keywords": [
+      "sprain",
+      "twisted ankle",
+      "sports injury",
+      "bruise",
+      "fall injury",
+      "التواء",
+      "التواء الكاحل",
+      "إصابة رياضية",
+      "كدمة"
+    ],
+    "content": "For sprains use RICE: rest, ice for 15-20 minutes several times a day, compression and elevation. See an orthopedic specialist if you cannot bear weight, the joint looks deformed, or pain does not improve in a few days, as an X-ray may be needed."
+  },
+  {
+    "id": "KB-023",
+    "title": "Skin rash and itching",
+    "title_ar": "الطفح الجلدي والحكة",
+    "specialty_id": "SP-DERM",
+    "triage": "routine",
+    "keywords": [
+      "rash",
+      "itching",
+      "itchy skin",
+      "hives",
+      "red spots",
+      "طفح جلدي",
+      "حكة",
+      "هرش",
+      "حساسية جلد",
+      "بقع حمراء"
+    ],
+    "content": "Rashes and itching are often caused by allergies, irritants or dry skin. Avoid new soaps or products, use fragrance-free moisturizer and cool compresses; antihistamines can ease itching. See a dermatologist if the rash spreads, blisters or lasts over a week. Rash with lip or tongue swelling or breathing difficulty is an emergency."
+  },
+  {
+    "id": "KB-024",
+    "title": "Acne",
+    "title_ar": "حب الشباب",
+    "specialty_id": "SP-DERM",
+    "triage": "self_care",
+    "keywords": [
+      "acne",
+      "pimples",
+      "breakouts",
+      "blackheads",
+      "حب الشباب",
+      "بثور",
+      "رؤوس سوداء"
+    ],
+    "content": "Acne is common and treatable. Wash gently twice daily, avoid squeezing spots and use non-comedogenic products. Over-the-counter benzoyl peroxide can help. A dermatologist can prescribe stronger treatment for persistent or scarring acne."
+  },
+  {
+    "id": "KB-025",
+    "title": "Eczema and dry skin",
+    "title_ar": "الإكزيما وجفاف الجلد",
+    "specialty_id": "SP-DERM",
+    "triage": "routine",
+    "keywords": [
+      "eczema",
+      "dry skin",
+      "flaky skin",
+      "cracked skin",
+      "إكزيما",
+      "اكزيما",
+      "جفاف الجلد",
+      "تقشر الجلد"
+    ],
+    "content": "Eczema causes dry, itchy, inflamed patches. Moisturize frequently, use lukewarm showers and gentle cleansers, and avoid triggers like wool and harsh soaps. A dermatologist can prescribe anti-inflammatory creams for flare-ups."
+  },
+  {
+    "id": "KB-026",
+    "title": "Fever in children",
+    "title_ar": "الحرارة عند الأطفال",
+    "specialty_id": "SP-PEDS",
+    "triage": "urgent",
+    "keywords": [
+      "child fever",
+      "baby fever",
+      "kid has fever",
+      "toddler temperature",
+      "حرارة الطفل",
+      "سخونية عند الأطفال",
+      "ابني عنده حرارة",
+      "طفلي سخن"
+    ],
+    "content": "Fever in children is usually from viral infections. Give paracetamol at the correct weight-based dose, offer fluids and dress lightly. Any fever in a baby under 3 months, fever over 3 days, a seizure, unusual drowsiness, breathing difficulty or a rash needs urgent pediatric assessment."
+  },
+  {
+    "id": "KB-027",
+    "title": "Eye redness and irritation",
+    "title_ar": "احمرار العين",
+    "specialty_id": "SP-OPHT",
+    "triage": "routine",
+    "keywords": [
+      "red eye",
+      "eye irritation",
+      "itchy eyes",
+      "conjunctivitis",
+      "pink eye",
+      "احمرار العين",
+      "التهاب العين",
+      "رمد",
+      "حكة في العين"
+    ],
+    "content": "Red, itchy or watery eyes are often due to allergy or conjunctivitis. Avoid rubbing, wash hands often, use clean cold compresses and stop wearing contact lenses. Eye pain, light sensitivity, blurred vision or injury should be checked by an ophthalmologist promptly."
+  },
+  {
+    "id": "KB-028",
+    "title": "Pregnancy check and bleeding",
+    "title_ar": "متابعة الحمل والنزيف",
+    "specialty_id": "SP-OBGY",
+    "triage": "urgent",
+    "keywords": [
+      "pregnancy",
+      "pregnant",
+      "bleeding during pregnancy",
+      "prenatal care",
+      "missed period",
+      "حمل",
+      "حامل",
+      "نزيف أثناء الحمل",
+      "متابعة حمل",
+      "تأخر الدورة"
+    ],
+    "content": "Regular prenatal visits with an obstetrician are recommended throughout pregnancy. Bleeding, severe abdominal pain, reduced baby movements or severe headache with swelling during pregnancy need urgent evaluation."
+  },
+  {
+    "id": "KB-029",
+    "title": "Menstrual pain and irregular periods",
+    "title_ar": "آلام الدورة وعدم انتظامها",
+    "specialty_id": "SP-OBGY",
+    "triage": "routine",
+    "keywords": [
+      "period pain",
+      "menstrual cramps",
+      "irregular periods",
+      "heavy periods",
+      "آلام الدورة",
+      "تقلصات الدورة",
+      "عدم انتظام الدورة",
+      "نزيف الدورة"
+    ],
+    "content": "Period cramps usually respond to heat, gentle exercise and anti-inflammatory pain relief. Very heavy bleeding, cycles that are very irregular, or pain that disrupts daily life should be assessed by a gynecologist."
+  },
+  {
+    "id": "KB-030",
+    "title": "Fatigue and tiredness",
+    "title_ar": "الإرهاق والتعب",
+    "specialty_id": "SP-INTM",
+    "triage": "routine",
+    "keywords": [
+      "fatigue",
+      "tiredness",
+      "always tired",
+      "low energy",
+      "weakness",
+      "إرهاق",
+      "تعب",
+      "خمول",
+      "ضعف عام"
+    ],
+    "content": "Persistent tiredness can relate to sleep, stress, anemia, thyroid problems or diabetes. Keep regular sleep, balanced meals and activity. Fatigue lasting more than 2-3 weeks, or with weight loss, fever or breathlessness, warrants an internal medicine check-up with blood tests."
+  },
+  {
+    "id": "KB-031",
+    "title": "Diabetes symptoms (high blood sugar)",
+    "title_ar": "أعراض السكري",
+    "specialty_id": "SP-INTM",
+    "triage": "routine",
+    "keywords": [
+      "diabetes",
+      "high blood sugar",
+      "frequent urination",
+      "excessive thirst",
+      "sugar",
+      "سكري",
+      "سكر",
+      "ارتفاع السكر",
+      "عطش شديد",
+      "كثرة التبول"
+    ],
+    "content": "Excessive thirst, frequent urination, tiredness and blurred vision may indicate high blood sugar. An internal medicine doctor can confirm with a simple blood test. Very high readings with vomiting, confusion or rapid breathing need emergency care."
+  },
+  {
+    "id": "KB-032",
+    "title": "Fainting",
+    "title_ar": "الإغماء",
+    "specialty_id": "SP-CARD",
+    "triage": "urgent",
+    "keywords": [
+      "fainting",
+      "passed out",
+      "blackout",
+      "syncope",
+      "إغماء",
+      "فقدان الوعي",
+      "وقعت من طولي"
+    ],
+    "content": "Brief fainting is often caused by standing up quickly, dehydration or heat. Lie down with legs raised and hydrate. Fainting during exercise, with chest pain or palpitations, or repeated episodes should be evaluated urgently by a cardiologist."
+  }
+]

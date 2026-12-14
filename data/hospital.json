@@ -1,0 +1,821 @@
+{
+  "hospital_group": {
+    "id": "NCMG",
+    "name": "Nile Crescent Medical Group",
+    "name_ar": "مجموعة الهلال النيلي الطبية",
+    "hotline": "+20 2 1234 5678"
+  },
+  "specializations": [
+    {
+      "id": "SP-CARD",
+      "name": "Cardiology",
+      "name_ar": "أمراض القلب",
+      "aliases": [
+        "heart",
+        "cardio",
+        "cardiologist",
+        "قلب",
+        "القلب"
+      ]
+    },
+    {
+      "id": "SP-NEUR",
+      "name": "Neurology",
+      "name_ar": "طب الأعصاب",
+      "aliases": [
+        "neuro",
+        "neurologist",
+        "brain",
+        "nerves",
+        "أعصاب",
+        "مخ"
+      ]
+    },
+    {
+      "id": "SP-ORTH",
+      "name": "Orthopedics",
+      "name_ar": "جراحة العظام",
+      "aliases": [
+        "bones",
+        "bone",
+        "joints",
+        "orthopedic",
+        "عظام",
+        "مفاصل"
+      ]
+    },
+    {
+      "id": "SP-DERM",
+      "name": "Dermatology",
+      "name_ar": "الأمراض الجلدية",
+      "aliases": [
+        "skin",
+        "dermatologist",
+        "جلد",
+        "جلدية"
+      ]
+    },
+    {
+      "id": "SP-PEDS",
+      "name": "Pediatrics",
+      "name_ar": "طب الأطفال",
+      "aliases": [
+        "children",
+        "kids",
+        "child",
+        "pediatrician",
+        "أطفال"
+      ]
+    },
+    {
+      "id": "SP-INTM",
+      "name": "Internal Medicine",
+      "name_ar": "الباطنة",
+      "aliases": [
+        "internal",
+        "general physician",
+        "internist",
+        "باطنة",
+        "باطنية"
+      ]
+    },
+    {
+      "id": "SP-ENT",
+      "name": "ENT",
+      "name_ar": "الأنف والأذن والحنجرة",
+      "aliases": [
+        "ear nose throat",
+        "otolaryngology",
+        "أنف وأذن",
+        "انف واذن"
+      ]
+    },
+    {
+      "id": "SP-GAST",
+      "name": "Gastroenterology",
+      "name_ar": "الجهاز الهضمي",
+      "aliases": [
+        "stomach",
+        "digestive",
+        "gastro",
+        "هضمي",
+        "معدة"
+      ]
+    },
+    {
+      "id": "SP-PULM",
+      "name": "Pulmonology",
+      "name_ar": "الأمراض الصدرية",
+      "aliases": [
+        "chest",
+        "lungs",
+        "respiratory",
+        "صدر",
+        "صدرية",
+        "رئة"
+      ]
+    },
+    {
+      "id": "SP-OBGY",
+      "name": "Obstetrics & Gynecology",
+      "name_ar": "النساء والتوليد",
+      "aliases": [
+        "gynecology",
+        "obgyn",
+        "women",
+        "pregnancy",
+        "نساء",
+        "توليد"
+      ]
+    },
+    {
+      "id": "SP-OPHT",
+      "name": "Ophthalmology",
+      "name_ar": "طب العيون",
+      "aliases": [
+        "eyes",
+        "eye",
+        "ophthalmologist",
+        "عيون",
+        "رمد"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "BR-CAI",
+      "name": "Cairo",
+      "name_ar": "القاهرة",
+      "country": "Egypt",
+      "address": "90 Teseen St, New Cairo",
+      "phone": "+20 2 2611 0000",
+      "aliases": [
+        "cairo",
+        "القاهرة",
+        "قاهرة"
+      ],
+      "hospital": "Nile Crescent Medical Group - Cairo Branch",
+      "specialization_ids": [
+        "SP-CARD",
+        "SP-NEUR",
+        "SP-ORTH",
+        "SP-DERM",
+        "SP-PEDS",
+        "SP-INTM",
+        "SP-ENT",
+        "SP-GAST",
+        "SP-PULM",
+        "SP-OBGY",
+        "SP-OPHT"
+      ]
+    },
+    {
+      "id": "BR-ALX",
+      "name": "Alexandria",
+      "name_ar": "الإسكندرية",
+      "country": "Egypt",
+      "address": "14 Fouad St, Downtown Alexandria",
+      "phone": "+20 3 4870 0000",
+      "aliases": [
+        "alex",
+        "alexandria",
+        "اسكندرية",
+        "الاسكندرية"
+      ],
+      "hospital": "Nile Crescent Medical Group - Alexandria Branch",
+      "specialization_ids": [
+        "SP-CARD",
+        "SP-NEUR",
+        "SP-ORTH",
+        "SP-DERM",
+        "SP-PEDS",
+        "SP-INTM"
+      ]
+    },
+    {
+      "id": "BR-RUH",
+      "name": "Riyadh",
+      "name_ar": "الرياض",
+      "country": "Saudi Arabia",
+      "address": "King Fahd Rd, Al Olaya, Riyadh",
+      "phone": "+966 11 400 0000",
+      "aliases": [
+        "riyadh",
+        "الرياض",
+        "رياض"
+      ],
+      "hospital": "Nile Crescent Medical Group - Riyadh Branch",
+      "specialization_ids": [
+        "SP-CARD",
+        "SP-NEUR",
+        "SP-ORTH",
+        "SP-PEDS",
+        "SP-INTM",
+        "SP-GAST",
+        "SP-PULM",
+        "SP-OBGY"
+      ]
+    },
+    {
+      "id": "BR-DXB",
+      "name": "Dubai",
+      "name_ar": "دبي",
+      "country": "UAE",
+      "address": "Al Wasl Rd, Jumeirah, Dubai",
+      "phone": "+971 4 300 0000",
+      "aliases": [
+        "dubai",
+        "دبي"
+      ],
+      "hospital": "Nile Crescent Medical Group - Dubai Branch",
+      "specialization_ids": [
+        "SP-CARD",
+        "SP-DERM",
+        "SP-PEDS",
+        "SP-INTM",
+        "SP-ENT",
+        "SP-OPHT",
+        "SP-OBGY"
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "id": "DOC-001",
+      "name": "Dr. Sarah Hassan",
+      "name_ar": "د. سارة حسن",
+      "specialty_id": "SP-NEUR",
+      "branch_id": "BR-CAI",
+      "years_experience": 14,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-002",
+      "name": "Dr. Omar Farouk",
+      "name_ar": "د. عمر فاروق",
+      "specialty_id": "SP-CARD",
+      "branch_id": "BR-CAI",
+      "years_experience": 18,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-003",
+      "name": "Dr. Mona El-Sayed",
+      "name_ar": "د. منى السيد",
+      "specialty_id": "SP-CARD",
+      "branch_id": "BR-CAI",
+      "years_experience": 9,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-004",
+      "name": "Dr. Tarek Abdelaziz",
+      "name_ar": "د. طارق عبد العزيز",
+      "specialty_id": "SP-ORTH",
+      "branch_id": "BR-CAI",
+      "years_experience": 12,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "id": "DOC-005",
+      "name": "Dr. Nour Kamel",
+      "name_ar": "د. نور كامل",
+      "specialty_id": "SP-DERM",
+      "branch_id": "BR-CAI",
+      "years_experience": 7,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-006",
+      "name": "Dr. Hany Mostafa",
+      "name_ar": "د. هاني مصطفى",
+      "specialty_id": "SP-PEDS",
+      "branch_id": "BR-CAI",
+      "years_experience": 16,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-007",
+      "name": "Dr. Rania Fathy",
+      "name_ar": "د. رانيا فتحي",
+      "specialty_id": "SP-INTM",
+      "branch_id": "BR-CAI",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-008",
+      "name": "Dr. Karim Zaki",
+      "name_ar": "د. كريم زكي",
+      "specialty_id": "SP-ENT",
+      "branch_id": "BR-CAI",
+      "years_experience": 10,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "id": "DOC-009",
+      "name": "Dr. Yasmin Adel",
+      "name_ar": "د. ياسمين عادل",
+      "specialty_id": "SP-GAST",
+      "branch_id": "BR-CAI",
+      "years_experience": 8,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-010",
+      "name": "Dr. Ahmed Shawky",
+      "name_ar": "د. أحمد شوقي",
+      "specialty_id": "SP-PULM",
+      "branch_id": "BR-CAI",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-011",
+      "name": "Dr. Dina Raouf",
+      "name_ar": "د. دينا رؤوف",
+      "specialty_id": "SP-OBGY",
+      "branch_id": "BR-CAI",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-012",
+      "name": "Dr. Sherif Naguib",
+      "name_ar": "د. شريف نجيب",
+      "specialty_id": "SP-OPHT",
+      "branch_id": "BR-CAI",
+      "years_experience": 20,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "id": "DOC-013",
+      "name": "Dr. Mahmoud Saleh",
+      "name_ar": "د. محمود صالح",
+      "specialty_id": "SP-CARD",
+      "branch_id": "BR-ALX",
+      "years_experience": 17,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-014",
+      "name": "Dr. Sarah Ibrahim",
+      "name_ar": "د. سارة إبراهيم",
+      "specialty_id": "SP-DERM",
+      "branch_id": "BR-ALX",
+      "years_experience": 6,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-015",
+      "name": "Dr. Amr Helmy",
+      "name_ar": "د. عمرو حلمي",
+      "specialty_id": "SP-NEUR",
+      "branch_id": "BR-ALX",
+      "years_experience": 12,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-016",
+      "name": "Dr. Heba Mansour",
+      "name_ar": "د. هبة منصور",
+      "specialty_id": "SP-ORTH",
+      "branch_id": "BR-ALX",
+      "years_experience": 9,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "id": "DOC-017",
+      "name": "Dr. Walid Gaber",
+      "name_ar": "د. وليد جابر",
+      "specialty_id": "SP-PEDS",
+      "branch_id": "BR-ALX",
+      "years_experience": 14,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-018",
+      "name": "Dr. Salma Youssef",
+      "name_ar": "د. سلمى يوسف",
+      "specialty_id": "SP-INTM",
+      "branch_id": "BR-ALX",
+      "years_experience": 10,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-019",
+      "name": "Dr. Khalid Al-Mansouri",
+      "name_ar": "د. خالد المنصوري",
+      "specialty_id": "SP-CARD",
+      "branch_id": "BR-RUH",
+      "years_experience": 19,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-020",
+      "name": "Dr. Layla Nasser",
+      "name_ar": "د. ليلى ناصر",
+      "specialty_id": "SP-CARD",
+      "branch_id": "BR-RUH",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "id": "DOC-021",
+      "name": "Dr. Faisal Al-Qahtani",
+      "name_ar": "د. فيصل القحطاني",
+      "specialty_id": "SP-NEUR",
+      "branch_id": "BR-RUH",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-022",
+      "name": "Dr. Abdullah Al-Harbi",
+      "name_ar": "د. عبدالله الحربي",
+      "specialty_id": "SP-ORTH",
+      "branch_id": "BR-RUH",
+      "years_experience": 16,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-023",
+      "name": "Dr. Noura Al-Shehri",
+      "name_ar": "د. نورة الشهري",
+      "specialty_id": "SP-PEDS",
+      "branch_id": "BR-RUH",
+      "years_experience": 8,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-024",
+      "name": "Dr. Majed Al-Otaibi",
+      "name_ar": "د. ماجد العتيبي",
+      "specialty_id": "SP-INTM",
+      "branch_id": "BR-RUH",
+      "years_experience": 12,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "id": "DOC-025",
+      "name": "Dr. Reem Al-Dosari",
+      "name_ar": "د. ريم الدوسري",
+      "specialty_id": "SP-GAST",
+      "branch_id": "BR-RUH",
+      "years_experience": 9,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-026",
+      "name": "Dr. Turki Al-Zahrani",
+      "name_ar": "د. تركي الزهراني",
+      "specialty_id": "SP-PULM",
+      "branch_id": "BR-RUH",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-027",
+      "name": "Dr. Hessa Al-Mutairi",
+      "name_ar": "د. حصة المطيري",
+      "specialty_id": "SP-OBGY",
+      "branch_id": "BR-RUH",
+      "years_experience": 14,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-028",
+      "name": "Dr. Omar Al-Rashid",
+      "name_ar": "د. عمر الراشد",
+      "specialty_id": "SP-CARD",
+      "branch_id": "BR-DXB",
+      "years_experience": 10,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "id": "DOC-029",
+      "name": "Dr. Aisha Al-Falasi",
+      "name_ar": "د. عائشة الفلاسي",
+      "specialty_id": "SP-DERM",
+      "branch_id": "BR-DXB",
+      "years_experience": 12,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-030",
+      "name": "Dr. Yousef Haddad",
+      "name_ar": "د. يوسف حداد",
+      "specialty_id": "SP-PEDS",
+      "branch_id": "BR-DXB",
+      "years_experience": 17,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-031",
+      "name": "Dr. Mariam Al-Suwaidi",
+      "name_ar": "د. مريم السويدي",
+      "specialty_id": "SP-INTM",
+      "branch_id": "BR-DXB",
+      "years_experience": 7,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-032",
+      "name": "Dr. Rami Khoury",
+      "name_ar": "د. رامي خوري",
+      "specialty_id": "SP-ENT",
+      "branch_id": "BR-DXB",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "id": "DOC-033",
+      "name": "Dr. Lina Saab",
+      "name_ar": "د. لينا صعب",
+      "specialty_id": "SP-OPHT",
+      "branch_id": "BR-DXB",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Mon",
+        "Wed"
+      ]
+    },
+    {
+      "id": "DOC-034",
+      "name": "Dr. Fatima Al-Hashemi",
+      "name_ar": "د. فاطمة الهاشمي",
+      "specialty_id": "SP-OBGY",
+      "branch_id": "BR-DXB",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "available_days": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ]
+    }
+  ]
+}
