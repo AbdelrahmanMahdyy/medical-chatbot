@@ -13,7 +13,7 @@ function Body({ r }) {
     case 'book_appointment':
       return (
         <div className="booking">
-          <div className="booking-title">Appointment details ready</div>
+          <div className="booking-title">Your appointment request</div>
           <dl>
             <dt>Doctor</dt><dd>{r.doctor_name} <span className="ar">{r.doctor_name_ar}</span></dd>
             <dt>Specialty</dt><dd>{r.specialty}</dd>
@@ -65,10 +65,10 @@ function Body({ r }) {
   }
 }
 
-export default function ActionCard({ response }) {
+export default function ActionCard({ response, debug }) {
   return (
     <>
-      <div className="tag">{response.action}</div>
+      {debug && <div className="tag">{response.action}</div>}
       <Body r={response} />
     </>
   )

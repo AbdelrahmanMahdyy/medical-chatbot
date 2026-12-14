@@ -10,6 +10,9 @@ const SUGGESTIONS = [
   'عندي كحة ناشفة من أسبوع',
 ]
 
+// Reviewers can append ?debug to the URL to see each raw JSON response; patients never see it.
+const DEBUG = new URLSearchParams(window.location.search).has('debug')
+
 function Message({ m }) {
   const [showJson, setShowJson] = useState(false)
   if (m.role === 'user') return <div className="msg user" dir="auto">{m.text}</div>
@@ -18,11 +21,11 @@ function Message({ m }) {
   const r = m.response
   return (
     <div className={`msg bot ${r.action ? 'action' : ''}`}>
-      {r.transcribed_text !== undefined && <><div className="tag">voice transcript</div><div dir="auto">{r.transcribed_text}</div></>}
+      {r.transcribed_text !== undefined && <><div className="tag">You said</div><div dir="auto">{r.transcribed_text}</div></>}
       {r.answer !== undefined && <div dir="auto">{r.answer}</div>}
-      {r.action && <ActionCard response={r} />}
-      <button className="json-toggle" onClick={() => setShowJson(!showJson)}>{showJson ? 'Hide' : 'Show'} JSON</button>
-      {showJson && <pre>{JSON.stringify(r, null, 2)}</pre>}
+      {r.action && <ActionCard response={r} debug={DEBUG} />}
+      {DEBUG && <button className="json-toggle" onClick={() => setShowJson(!showJson)}>{showJson ? 'Hide' : 'Show'} JSON</button>}
+      {DEBUG && showJson && <pre>{JSON.stringify(r, null, 2)}</pre>}
     </div>
   )
 }
