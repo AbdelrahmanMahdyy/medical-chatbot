@@ -205,11 +205,22 @@ All prompts live in [`app/prompts.py`](app/prompts.py), so they can be reviewed 
 `POST /chat` with `{"message": "...", "session_id": "optional"}` returns
 `{"session_id": "...", "response": ...}`, where `response` is **exactly one** of:
 
-```jsonc
-{ "answer": "conversational text in the user's language" }
+A conversational answer:
 
-{ "action": "book_appointment" | "list_doctors" | "list_specializations" | "list_branches"
-          | "select_doctor" | "unknown_branch" | "unknown_specialty", ...verified fields }
+```json
+{
+  "answer": "conversational text in the user's language"
+}
+```
+
+Or a structured action, followed by its verified fields:
+
+```jsonc
+{
+  "action": "book_appointment"
+  // other actions: list_doctors, list_specializations, list_branches,
+  //                select_doctor, unknown_branch, unknown_specialty
+}
 ```
 
 Booking example (every value comes from the dataset):
@@ -217,10 +228,15 @@ Booking example (every value comes from the dataset):
 ```json
 {
   "action": "book_appointment",
-  "doctor_id": "DOC-001", "doctor_name": "Dr. Sarah Hassan", "doctor_name_ar": "د. سارة حسن",
-  "specialty": "Neurology", "specialty_id": "SP-NEUR",
-  "branch": "Cairo", "branch_id": "BR-CAI",
-  "hospital": "Nile Crescent Medical Group - Cairo Branch", "hospital_id": "NCMG",
+  "doctor_id": "DOC-001",
+  "doctor_name": "Dr. Sarah Hassan",
+  "doctor_name_ar": "د. سارة حسن",
+  "specialty": "Neurology",
+  "specialty_id": "SP-NEUR",
+  "branch": "Cairo",
+  "branch_id": "BR-CAI",
+  "hospital": "Nile Crescent Medical Group - Cairo Branch",
+  "hospital_id": "NCMG",
   "available_days": ["Mon", "Wed"]
 }
 ```
