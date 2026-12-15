@@ -1,6 +1,6 @@
 """Hospital group data: loading, lookups and bilingual name matching.
 
-The LLM only extracts raw mentions ("Dr. Sarah", "قلب", "alex"); this module
+The LLM only extracts raw mentions ("dr omar", "أطفال", "riyadh"); this module
 resolves them against the real dataset so structured responses never contain
 invented doctors, branches or specialties.
 """
