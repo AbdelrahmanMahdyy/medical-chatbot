@@ -24,7 +24,8 @@ can act on it directly.
 | **Welcome screen**<br>![Welcome screen](docs/screenshots/01-welcome.png) | **Symptoms to booking (English)**<br>![Symptoms to booking (English)](docs/screenshots/02-en-symptoms-to-booking.png) |
 | **Symptoms to booking (Egyptian Arabic)**<br>![Symptoms to booking (Egyptian Arabic)](docs/screenshots/03-ar-symptoms-to-booking.png) | **Doctor and specialty lookups**<br>![Doctor and specialty lookups](docs/screenshots/04-en-lookups.png) |
 | **Branches and doctors (Arabic)**<br>![Branches and doctors (Arabic)](docs/screenshots/05-ar-branches-and-doctors.png) | **Ambiguous name: asks instead of guessing**<br>![Ambiguous name: asks instead of guessing](docs/screenshots/06-ambiguous-doctor.png) |
-| **Emergency triage (Arabic)**<br>![Emergency triage (Arabic)](docs/screenshots/07-ar-emergency.png) | **Mobile, Arabic**<br>![Mobile, Arabic](docs/screenshots/09-mobile-ar.png) |
+| **Emergency triage (Arabic)**<br>![Emergency triage (Arabic)](docs/screenshots/07-ar-emergency.png) | **Voice input**<br>![Voice input](docs/screenshots/08-voice-input.png) |
+| **Mobile, Arabic**<br>![Mobile, Arabic](docs/screenshots/09-mobile-ar.png) | |
 
 ---
 
