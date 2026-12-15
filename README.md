@@ -17,10 +17,20 @@ can act on it directly.
 - 🚑 Safety triage: emergency symptoms always lead with ambulance / ER guidance
 - 💸 Runs entirely on free cloud tiers with one API key, and no model downloads
 
+## Screenshots
+
+| | |
+|---|---|
+| **Welcome screen**<br>![Welcome screen](docs/screenshots/01-welcome.png) | **Symptoms to booking (English)**<br>![Symptoms to booking (English)](docs/screenshots/02-en-symptoms-to-booking.png) |
+| **Symptoms to booking (Egyptian Arabic)**<br>![Symptoms to booking (Egyptian Arabic)](docs/screenshots/03-ar-symptoms-to-booking.png) | **Doctor and specialty lookups**<br>![Doctor and specialty lookups](docs/screenshots/04-en-lookups.png) |
+| **Branches and doctors (Arabic)**<br>![Branches and doctors (Arabic)](docs/screenshots/05-ar-branches-and-doctors.png) | **Ambiguous name: asks instead of guessing**<br>![Ambiguous name: asks instead of guessing](docs/screenshots/06-ambiguous-doctor.png) |
+| **Emergency triage (Arabic)**<br>![Emergency triage (Arabic)](docs/screenshots/07-ar-emergency.png) | **Mobile, Arabic**<br>![Mobile, Arabic](docs/screenshots/09-mobile-ar.png) |
+
 ---
 
 ## Contents
 
+- [Screenshots](#screenshots)
 1. [Launch the demo](#1-launch-the-demo)
 2. [What to try](#2-what-to-try)
 3. [Architecture](#3-architecture)
