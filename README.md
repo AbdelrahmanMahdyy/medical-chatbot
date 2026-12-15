@@ -7,6 +7,10 @@ doctor at the right branch. Requests to *do* something (book an appointment, fin
 specialties or branches) return **verified, structured data**, never free text, so a booking system
 can act on it directly.
 
+**▶ Live demo: [medical-chatbot-ashen.vercel.app](https://medical-chatbot-ashen.vercel.app)**
+(add [`/?debug`](https://medical-chatbot-ashen.vercel.app/?debug) to see the JSON behind every reply). It runs on a free tier,
+so the first request after a quiet spell can take a few seconds.
+
 **Highlights**
 
 - 🗣️ Arabic (Modern Standard and dialects such as Egyptian) and English, replying in the user's language
@@ -33,6 +37,7 @@ can act on it directly.
 
 - [Screenshots](#screenshots)
 1. [Launch the demo](#1-launch-the-demo)
+   - [Deployment](#deployment)
 2. [What to try](#2-what-to-try)
 3. [Architecture](#3-architecture)
 4. [Why this tech stack](#4-why-this-tech-stack)
@@ -86,6 +91,27 @@ npm run build                               # rebuild the bundle served on :8000
 **Re-record the example conversations** against the live API:
 `python scripts/generate_examples.py examples/voice_sample.wav`
 
+### Deployment
+
+The live demo runs on **Vercel's free Hobby plan** as a single Python serverless function: FastAPI
+serves both the API and the pre-built UI from `app/main.py`, so there is one deployment, not two.
+
+- Vercel is connected to this GitHub repo, so **every push to `main` redeploys** automatically.
+- `GEMINI_API_KEY` is set as a Vercel environment variable, never committed.
+- [`vercel.json`](vercel.json) raises the function time limit to 60 s; `.python-version` pins
+  Python 3.12; `.vercelignore` keeps the UI source, docs and tests out of the bundle.
+- Serverless instances have no shared memory and a read-only disk, so conversation state lives in
+  the signed `session_id` (see [Architecture](#3-architecture)) and the embedding cache stays in memory.
+
+To deploy your own copy: import the repo at [vercel.com/new](https://vercel.com/new), add
+`GEMINI_API_KEY` under Environment Variables, and deploy. A [`Dockerfile`](Dockerfile) (port 7860)
+is also included for container hosts such as Cloud Run, Render or Hugging Face Spaces:
+
+```bash
+docker build -t medical-chatbot .
+docker run -p 7860:7860 -e GEMINI_API_KEY=... medical-chatbot
+```
+
 ## 2. What to try
 
 | Try saying | What happens |
@@ -125,7 +151,9 @@ Full transcripts recorded against the live API are in [`examples/`](examples/).
    (Arabic letter normalisation, title stripping, partial names, aliases). The response JSON is built
    from dataset rows only. Ambiguous or unknown mentions produce a clarification with real options.
 4. **Memory.** Each `session_id` keeps the message history and a small clinical context (suggested
-   specialty, chosen branch, last doctors offered), so short follow-ups work.
+   specialty, chosen branch, last doctors offered), so short follow-ups work. The state travels inside
+   the `session_id` itself (compressed and HMAC-signed so it can't be forged), so a conversation
+   survives restarts and serverless cold starts without a database.
 
 ### Key design decision: language model for intent, code for facts
 
@@ -319,7 +347,8 @@ All data is fictional and AI-generated.
 ### Infrastructure and operations
 - **Containerise** (Docker) and deploy to a managed platform (Cloud Run, ECS, Azure Container Apps)
   behind HTTPS and a CDN for the UI.
-- **Persist sessions** in Redis or Postgres instead of memory, so the app can run on multiple instances.
+- **Persist sessions** in Redis or Postgres: the signed-token approach used in the demo works across
+  instances, but a server-side store is needed for audit trails, size limits and revoking sessions.
 - **Observability**: structured logs, traces of each LLM call (latency, tokens, cost), dashboards and
   alerts, plus a feedback button for patients.
 - **CI/CD**: tests and evals on every pull request, staging before production.
@@ -345,6 +374,8 @@ data/             hospital dataset + medical knowledge base
 examples/         recorded conversations + voice sample
 scripts/          example recorder
 tests/            offline tests (LLM stubbed)
+vercel.json       Vercel function settings (live demo)
+Dockerfile        container image for other hosts
 ```
 
 ---
