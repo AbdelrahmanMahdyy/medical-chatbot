@@ -95,3 +95,24 @@ def test_router_failure_falls_back_to_medical(monkeypatch):
     monkeypatch.setattr(engine, "_llm", broken)
     _, r = engine.chat("عندي كحة")
     assert r == {"answer": "answer"}
+
+
+def test_conversation_survives_cold_start(fake_llm):
+    """A new server instance (empty memory) restores the conversation from the session token."""
+    routes, _ = fake_llm
+    routes += [{"intent": "medical"}, {"intent": "book"}]
+    sid, _ = engine.chat("I've had a severe headache and fever for two days")
+    engine._sessions.clear()
+    _, r2 = engine.chat("yes please", sid)
+    assert r2["action"] == "select_doctor"
+    assert all(o["specialty"] == "Neurology" for o in r2["options"])
+
+
+def test_tampered_session_token_starts_fresh(fake_llm):
+    routes, _ = fake_llm
+    routes += [{"intent": "medical"}, {"intent": "other"}]
+    sid, _ = engine.chat("I've had a severe headache and fever for two days")
+    engine._sessions.clear()
+    head, token = sid.split(".", 1)
+    engine.chat("hello", f"{head}.{'A' * len(token)}")
+    assert engine._sessions[head].messages[0]["content"] == "hello"

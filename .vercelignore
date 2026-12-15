@@ -1,0 +1,8 @@
+.env
+.venv/
+docs/
+examples/
+frontend/
+tests/
+scripts/
+data/kb_embeddings.json

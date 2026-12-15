@@ -38,7 +38,10 @@ def _kb_matrix() -> np.ndarray | None:
         return None
     if vectors is None:
         return None
-    _CACHE.write_text(json.dumps({"ids": ids, "vectors": vectors}))
+    try:
+        _CACHE.write_text(json.dumps({"ids": ids, "vectors": vectors}))
+    except OSError:  # read-only filesystem (serverless): keep the vectors in memory only
+        pass
     return np.array(vectors, dtype=np.float32)
 
 

@@ -8,11 +8,15 @@ Flow per message:
 
 The LLM never writes an action payload; every doctor, specialty and branch in one comes from the dataset.
 """
+import base64
+import hashlib
+import hmac
 import json
 import logging
 import re
 import uuid
-from dataclasses import dataclass, field
+import zlib
+from dataclasses import asdict, dataclass, field
 
 from app.clients import complete
 from app.config import get_settings
@@ -33,7 +37,43 @@ class Conversation:
     candidate_ids: list[str] = field(default_factory=list)  # doctors offered in the last list/clarification
 
 
-_sessions: dict[str, Conversation] = {}
+_sessions: dict[str, Conversation] = {}  # warm-instance cache; the signed token below is the source of truth
+
+
+# ---------------------------------------------------------------- stateless sessions
+# The session_id handed to the client is "<id>.<signed, compressed conversation state>", so a
+# conversation survives restarts and serverless cold starts with no database. The HMAC stops
+# clients from forging history; the key is derived from the server's API key.
+def _session_key() -> bytes:
+    return hashlib.sha256(b"session:" + get_settings().llm_key.encode()).digest()
+
+
+def _dump(conv: Conversation) -> str:
+    conv.messages = conv.messages[-2 * HISTORY_TURNS:]
+    raw = zlib.compress(json.dumps(asdict(conv), ensure_ascii=False).encode())
+    sig = hmac.new(_session_key(), raw, "sha256").digest()[:16]
+    return base64.urlsafe_b64encode(sig + raw).decode().rstrip("=")
+
+
+def _load(token: str) -> Conversation | None:
+    try:
+        data = base64.urlsafe_b64decode(token + "=" * (-len(token) % 4))
+        sig, raw = data[:16], data[16:]
+        if not hmac.compare_digest(sig, hmac.new(_session_key(), raw, "sha256").digest()[:16]):
+            return None
+        return Conversation(**json.loads(zlib.decompress(raw)))
+    except Exception:  # malformed or stale token: start a fresh conversation
+        return None
+
+
+def _restore(session_id: str | None) -> tuple[str, Conversation]:
+    sid, _, token = (session_id or "").partition(".")
+    if sid and sid in _sessions:
+        return sid, _sessions[sid]
+    conv = (_load(token) if token else None) or Conversation()
+    sid = sid or uuid.uuid4().hex
+    _sessions[sid] = conv
+    return sid, conv
 
 
 def _llm(system: str, messages: list[dict], json_mode: bool = False, temperature: float = 0.3) -> str:
@@ -230,8 +270,7 @@ ACTIONS = {"book": handle_book, "list_doctors": handle_list_doctors,
 
 # ---------------------------------------------------------------- entry point
 def chat(message: str, session_id: str | None = None) -> tuple[str, dict]:
-    session_id = session_id or uuid.uuid4().hex
-    conv = _sessions.setdefault(session_id, Conversation())
+    sid, conv = _restore(session_id)
     conv.messages.append({"role": "user", "content": message})
     r = route(conv)
     if r["intent"] in ACTIONS:
@@ -243,4 +282,4 @@ def chat(message: str, session_id: str | None = None) -> tuple[str, dict]:
     # keep the assistant turn in history so follow-ups ("yes", "the second one") have context
     conv.messages.append({"role": "assistant",
                           "content": response.get("answer") or json.dumps(response, ensure_ascii=False)})
-    return session_id, response
+    return f"{sid}.{_dump(conv)}", response
